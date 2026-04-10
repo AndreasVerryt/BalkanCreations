@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Schrijf assets/booking-data.json en assets/booking-data.embed.js vanuit de Salonized widget API."""
+"""Schrijf public/assets/booking-data.json en public/assets/booking-data.embed.js vanuit de Salonized widget API."""
 import json
 import os
 import urllib.request
@@ -7,8 +7,8 @@ import urllib.request
 LOC = "J2Z3FPHcFGgNLuRCL6cqkYub"
 BASE = f"https://api.salonized.com/widget_api/locations/{LOC}"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-OUT = os.path.join(ROOT, "assets", "booking-data.json")
-OUT_EMBED = os.path.join(ROOT, "assets", "booking-data.embed.js")
+OUT = os.path.join(ROOT, "public", "assets", "booking-data.json")
+OUT_EMBED = os.path.join(ROOT, "public", "assets", "booking-data.embed.js")
 
 
 def req(url: str):

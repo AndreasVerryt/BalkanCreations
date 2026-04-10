@@ -2,7 +2,7 @@
 # Vernieuwt lokale Instagram-stills + reel voor de homepage (vereist: python3 -m pip install yt-dlp).
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
-MEDIA="$ROOT/assets/media"
+MEDIA="$ROOT/public/assets/media"
 mkdir -p "$MEDIA"
 UA='Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36'
 
